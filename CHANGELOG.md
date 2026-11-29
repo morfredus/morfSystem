@@ -6,6 +6,12 @@ et du [versionnage sémantique](https://semver.org/lang/fr/).
 morfSystem est un dépôt de **documentation** : ses versions décrivent l'évolution
 de la doc de référence, pas d'un logiciel.
 
+## [1.9.7] - 2026-11-29
+
+### Changed
+
+- `docs/TESTER-MISE-A-JOUR-LOCALE.md`: mentions the `clone_targets` list of morfUpdate 0.11.0 (update of morfTools and morfPackages from morfMonitor).
+
 ## [1.9.6] - 2026-11-27
 
 ### Changed

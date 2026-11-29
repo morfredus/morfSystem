@@ -86,7 +86,7 @@ sudo apt install ./morfmonitor-0.14.4-linux-arm64.deb
 
 Installer **morfUpdate d'abord**, puis morfMonitor. Par défaut, l'agent ne se
 met pas à jour lui-même (l'auto-mise à jour existe depuis morfUpdate 0.8.0, mais
-seulement sur déclaration explicite `"self": true`, à réserver au banc de test) ; sans 0.4.5, un `/healthz` trop lent affiche un échec
+seulement sur déclaration explicite `"self": true`, à réserver au banc de test). Depuis morfUpdate 0.11.0, la liste `clone_targets` de `morfupdate.json` permet aussi de mettre à jour morfTools et morfPackages (fast-forward de leur clone) : y adapter `clone_dir` à la machine ; sans 0.4.5, un `/healthz` trop lent affiche un échec
 alors que le paquet est déjà posé. Adapter les noms de fichiers à `ls`.
 
 Un `apt` n'écrase pas forcément `/etc/morfsystem/morfsystem.json`. Ce fichier
