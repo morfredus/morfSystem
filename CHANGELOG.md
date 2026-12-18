@@ -6,6 +6,12 @@ et du [versionnage sémantique](https://semver.org/lang/fr/).
 morfSystem est un dépôt de **documentation** : ses versions décrivent l'évolution
 de la doc de référence, pas d'un logiciel.
 
+## [1.9.8] - 2026-12-18
+
+### Removed
+
+- GatewayLab (archived, replaced by LanAtlas) removed from the docs and examples.
+
 ## [1.9.7] - 2026-11-29
 
 ### Changed

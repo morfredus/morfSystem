@@ -126,11 +126,11 @@ Chaque analyse doit pouvoir expliquer la période étudiée, la comparaison de
 référence et la raison d'une alerte. Une anomalie est un signal à examiner,
 jamais une affirmation de cause.
 
-### Étape 2 - Analyse réseau avec GatewayLab
+### Étape 2 - Analyse réseau avec LanAtlas
 
-GatewayLab constitue le prochain domaine naturel : il connaît les équipements
+LanAtlas constitue le prochain domaine naturel : il connaît les équipements
 vus sur le réseau et les événements de présence. morfAnalytics devra en tirer
-une page de compréhension du réseau, sans se substituer à GatewayLab pour le
+une page de compréhension du réseau, sans se substituer à LanAtlas pour le
 scan, l'inventaire ou les décisions immédiates.
 
 Les analyses visées sont :

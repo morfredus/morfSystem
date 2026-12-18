@@ -142,7 +142,7 @@ PhotoHub, morfPhoto, morfAnalytics, morfBeacon, morfMonitor, SiteWatch, morfColl
 
 ### Hors de ce récit
 
-Les validations absentes de ces pages ne sont pas des échecs : elles n'ont simplement pas été racontées ici. morfNotify, morfSync et morfDashboard ont désormais été **compilés, installés et démarrés** lors d'une primo-installation complète depuis zéro (voir « Primo-installation complète depuis zéro » plus bas), mais leur usage fonctionnel de bout en bout n'est pas entièrement raconté ici ; GatewayLab et ComponentHub ne le sont pas non plus. Voir [l'écosystème](ECOSYSTEM.md) pour la carte complète.
+Les validations absentes de ces pages ne sont pas des échecs : elles n'ont simplement pas été racontées ici. morfNotify, morfSync et morfDashboard ont désormais été **compilés, installés et démarrés** lors d'une primo-installation complète depuis zéro (voir « Primo-installation complète depuis zéro » plus bas), mais leur usage fonctionnel de bout en bout n'est pas entièrement raconté ici ; ComponentHub ne l'est pas non plus. Voir [l'écosystème](ECOSYSTEM.md) pour la carte complète.
 
 ## Compilation sur les plateformes réellement utilisées
 

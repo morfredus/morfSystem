@@ -29,7 +29,6 @@ C[morfMonitor]
 D[morfAnalytics]
 E[morfSync]
 F[MeteoHub]
-G[GatewayLab]
 H[ComponentHub]
 
 A --- C
@@ -37,7 +36,6 @@ A --- D
 C --- D
 E --- H
 F --- D
-G --- C
 
 style A fill:#dfefff
 style B fill:#dfefff
@@ -45,7 +43,6 @@ style C fill:#dfefff
 style D fill:#dfefff
 style E fill:#dfefff
 style F fill:#dfefff
-style G fill:#dfefff
 style H fill:#dfefff
 ```
 
@@ -95,7 +92,6 @@ Exemples :
 
 - morfSensor
 - MeteoHub
-- GatewayLab
 
 Ces projets ne cherchent pas à analyser leurs données.
 

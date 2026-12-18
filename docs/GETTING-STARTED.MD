@@ -67,7 +67,6 @@ Elles restent cependant autonomes.
 Exemples :
 
 - MeteoHub
-- GatewayLab
 - ComponentHub
 - SiteWatch
 - PhotoHub

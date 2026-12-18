@@ -74,7 +74,6 @@ C --> Tools
 C --> Deploy
 
 D --> Monitor
-D --> GatewayLab
 D --> ComponentHub
 D --> Dashboard
 D --> PhotoHub
@@ -203,16 +202,6 @@ Supervision.
 Il observe.
 
 Il ne pilote jamais les autres composants.
-
----
-
-## GatewayLab
-
-Découverte et analyse réseau.
-
-Visualisation des équipements.
-
-Diagnostic de l'environnement réseau.
 
 ---
 
