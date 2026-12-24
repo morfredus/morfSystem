@@ -6,6 +6,14 @@ et du [versionnage sémantique](https://semver.org/lang/fr/).
 morfSystem est un dépôt de **documentation** : ses versions décrivent l'évolution
 de la doc de référence, pas d'un logiciel.
 
+## [1.10.0] - 2026-12-24
+
+### Added
+
+- morfIoT (service) and morfDesktop (application) in `docs/ECOSYSTEM.md`; the `morfiot/1`
+  contract and the preferred-port rule in `docs/CONTRACTS.md`; in `docs/NON-GOALS.md`, morfIoT
+  communicates with devices and automates nothing.
+
 ## [1.9.8] - 2026-12-18
 
 ### Removed

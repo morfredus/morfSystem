@@ -189,6 +189,16 @@ contrat écrit :
 
 ---
 
+## Objets connectés : `morfiot/1`
+
+API HTTP de morfIoT, découverte par la capacité `iot_control`. Le contrat est décrit dans le dépôt [morfIoT](https://github.com/morfredus/morfIoT/blob/main/docs/fr/API.md).
+
+## Ports
+
+Le port d'un service est un port **préféré**. S'il est occupé, le service prend le premier libre entre 8788 et 9199 et l'annonce dans `status_port`. Un consommateur lit ce champ au lieu de supposer un numéro.
+
+---
+
 # Les contrats sont publics
 
 Tous les contrats de morfSystem doivent être documentés.

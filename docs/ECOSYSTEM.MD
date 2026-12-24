@@ -145,6 +145,16 @@ morfAnalytics : seuls les objets déjà collectés par morfCollector sont import
 
 ---
 
+## morfIoT
+
+Point d'accès unique aux objets connectés.
+
+Il connaît les protocoles des fabricants (Tuya, Philips Hue, tado°) et les présente par capacités : interrupteur, luminosité, couleur, consigne de chauffage, mesures.
+
+Les consommateurs demandent une action sans connaître le fabricant. Il n'automatise rien.
+
+---
+
 ## morfNotify
 
 Diffusion des notifications.
@@ -272,6 +282,16 @@ n'existe donc ni `morf deploy PhotoHub`, ni `morf purge PhotoHub`, ni unité de
 service : ces gestes appartiennent aux services administrables, pas aux
 applications clientes. Le badge « non supervisé » décrit une relation, pas un
 défaut.
+
+## morfDesktop
+
+Terminal de commande posé dans une pièce.
+
+Il est le client de morfIoT : il montre les équipements de sa pièce et envoie les commandes.
+
+Il ne connaît aucun protocole et ne détient aucune donnée.
+
+---
 
 ## LanAtlas
 

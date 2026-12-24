@@ -102,6 +102,8 @@ L'objectif est de construire un écosystème logiciel cohérent.
 
 Les ESP32 constituent simplement une des plateformes supportées.
 
+morfIoT ne change pas cela : il communique avec les objets connectés (lire un état, envoyer une commande) et s'arrête là. Scénarios, plannings et automatismes ne lui appartiennent pas.
+
 ---
 
 # morfSystem n'est pas une collection d'API
